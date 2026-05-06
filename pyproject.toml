@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdlint"
+version = "0.2.0"
+description = "Opinionated, fast markdown linter."
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+mdlint = "mdlint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
